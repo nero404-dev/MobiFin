@@ -1,0 +1,114 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-family: "Prosto One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    scroll-behavior: smooth;
+}
+
+.body {
+    background-color: var(--light-grey);
+}
+
+.dark-mode .body {
+    background-color: var(--navy);
+}
+
+:root {
+
+    /* colors */
+
+    --orange: #ff6800;
+    --tr-orange: #ff6800e7;
+    --blue: #008fd3;
+    --tr-blue: #0090d3ef;
+    --light-blue: #eaf8ff;
+    --light-orange: #fff0e6;
+    --tr-light-blue: #eaf8ffef;
+    --navy: #001d3f;
+    --tr-navy: #001d3fef;
+    --navy-2: #002a5a;
+    --tr-navy-2: #002a5aef;
+    --light-grey: #fcfcfc;
+    --tr-light-grey: #fcfcfcea;
+
+    --grey-1: #cdcdcd;
+    --grey-1-tr: #cdcdcded;
+    --grey-1-tr-2: #cdcdcd66;
+    --grey-2: #333333;
+    --grey-3: #8d9295;
+    --grey-4: #a4a4a4;
+    --grey-5: #444444;
+    --grey-6: #555555;
+    --grey-7: #666666;
+    --grey-black-1: #121212;
+
+    /* fonts */
+    --font-1: Arial;
+    --font-2: monospace;
+
+    --box-shadow-before-hover: 0 2px 5px rgba(0, 0, 0, 0.2);
+    --box-shadow-after-hover: 0 2px 5px rgba(0, 0, 0, 0.6);
+
+}
+
+.prosto-one-regular {
+    font-family: "Prosto One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+section .in-section {
+    width: 90%;
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+section .in-section .section-title {
+    width: 50%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+section .in-section .section-title h3, section .section-title h1 {
+    text-align: center;
+}
+
+section .in-section .section-title h3 {
+    letter-spacing: 4px;
+    font-weight: 100;
+    margin: 5px 0;
+    font-size: 18px;
+    color: var(--orange);
+}
+
+section .in-section .section-title h1 {
+    font-size: 38px;
+    margin: 10px 0 30px 0;
+    line-height: 56px;
+    color: var(--navy);
+}
+
+.dark-mode section .in-section .section-title h1 {
+    color: var(--light-blue);
+}
+
+/* <---> */
+
+@media screen and (max-width: 432px) { /* 414px */
+    section .in-section .section-title {
+        width: 100%;
+        padding: 10px 0;
+    }
+    section .in-section .section-title h3 {
+        letter-spacing: 3px;
+        line-height: 26px;
+        font-size: 14px;
+    }
+    section .in-section .section-title h1 {
+        font-size: 28px;
+        line-height: 42px;
+    }
+}
